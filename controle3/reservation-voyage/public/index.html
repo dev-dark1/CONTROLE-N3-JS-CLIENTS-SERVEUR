@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VoyageReve - Reservation de Voyage</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="hero" id="accueil">
+      <div class="hero-bg"></div>
+      <div class="hero-overlay"></div>
+
+      <nav class="navbar">
+        <a href="#accueil" class="logo">VOYAGE<b>R&Ecirc;VE</b></a>
+        <div class="links">
+          <a href="#accueil">Accueil</a>
+          <a href="#destinations">Destinations</a>
+          <a href="#formulaire">Reserver</a>
+          <a href="#liste">Mes Voyages</a>
+        </div>
+      </nav>
+
+      <svg class="cloud cloud-one" viewBox="0 0 180 60">
+        <ellipse cx="48" cy="36" rx="42" ry="16"></ellipse>
+        <ellipse cx="90" cy="28" rx="34" ry="22"></ellipse>
+        <ellipse cx="130" cy="37" rx="38" ry="15"></ellipse>
+      </svg>
+
+      <svg class="cloud cloud-two" viewBox="0 0 180 60">
+        <ellipse cx="48" cy="36" rx="42" ry="16"></ellipse>
+        <ellipse cx="90" cy="28" rx="34" ry="22"></ellipse>
+        <ellipse cx="130" cy="37" rx="38" ry="15"></ellipse>
+      </svg>
+
+      <div class="float-icon plane-icon">
+        <svg viewBox="0 0 64 64">
+          <path d="M60 20L44 28 36 12 28 16l8 16-20 8-4-8-8 4 4 16 16-4 4 8 8-4-4-8 20-8 8 4z"></path>
+        </svg>
+      </div>
+
+      <div class="float-icon bus-icon">
+        <svg viewBox="0 0 64 64">
+          <rect x="4" y="14" width="56" height="34" rx="4"></rect>
+          <line x1="4" y1="34" x2="60" y2="34"></line>
+          <circle cx="16" cy="54" r="6"></circle>
+          <circle cx="48" cy="54" r="6"></circle>
+        </svg>
+      </div>
+
+      <div class="float-icon car-icon">
+        <svg viewBox="0 0 64 64">
+          <path d="M8 36l6-14h36l6 14"></path>
+          <rect x="4" y="34" width="56" height="18" rx="4"></rect>
+          <circle cx="16" cy="54" r="6"></circle>
+          <circle cx="48" cy="54" r="6"></circle>
+        </svg>
+      </div>
+
+      <div class="hero-content">
+        <span class="pretitle">Partez vers l'extraordinaire</span>
+        <h1>Decouvrez le <em>monde</em></h1>
+        <p>Avion &middot; Bus &middot; Voiture - Reservez en 2 minutes</p>
+        <a href="#formulaire" class="hero-btn">Commencer</a>
+      </div>
+
+      <div class="search-bar">
+        <div class="sf">
+          <span class="lbl">Destination</span>
+          <input type="text" id="searchDestination" placeholder="Ou voulez-vous aller ?" />
+        </div>
+        <div class="sf">
+          <span class="lbl">Transport</span>
+          <select id="searchTransport">
+            <option>Avion</option>
+            <option>Bus</option>
+            <option>Train</option>
+            <option>Voiture</option>
+          </select>
+        </div>
+        <div class="sf">
+          <span class="lbl">Date depart</span>
+          <input type="date" id="searchDate" />
+        </div>
+        <div class="sf">
+          <span class="lbl">Voyageurs</span>
+          <select id="searchPersonnes">
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+            <option>4</option>
+            <option>5</option>
+          </select>
+        </div>
+        <button class="search-btn" id="searchBtn" type="button">&rarr;</button>
+      </div>
+    </header>
+
+    <section class="destinations" id="destinations">
+      <div class="section-title">
+        <span>NOS DESTINATIONS</span>
+        <h2>Explorez le monde <em>a votre facon</em></h2>
+      </div>
+
+      <div class="masonry">
+        <article class="pkg-card card-lg" onclick="scrollToForm()">
+          <div class="card-transport-badge">Avion</div>
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=700&q=80" alt="Agadir" />
+          <div class="card-overlay"></div>
+          <div class="card-content">
+            <span>Vol direct &middot; ete</span>
+            <h3>Agadir</h3>
+            <p>A partir de 1 800 MAD</p>
+          </div>
+        </article>
+
+        <article class="pkg-card" onclick="scrollToForm()">
+          <div class="card-transport-badge">Avion</div>
+          <img src="https://images.unsplash.com/photo-1556388158-158ea5ccacbd?w=600&q=80" alt="Dubai" />
+          <div class="card-overlay"></div>
+          <div class="card-content">
+            <span>Voyage rapide</span>
+            <h3>Dubai</h3>
+            <p>A partir de 8 500 MAD</p>
+          </div>
+        </article>
+
+        <article class="pkg-card" onclick="scrollToForm()">
+          <div class="card-transport-badge">Voiture</div>
+          <img src="https://images.unsplash.com/photo-1502877338535-766e1452684a?w=600&q=80" alt="Essaouira" />
+          <div class="card-overlay"></div>
+          <div class="card-content">
+            <span>Road trip</span>
+            <h3>Essaouira</h3>
+            <p>A partir de 280 MAD</p>
+          </div>
+        </article>
+
+        <article class="pkg-card" onclick="scrollToForm()">
+          <div class="card-transport-badge">Bus</div>
+          <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?w=600&q=80" alt="Marrakech" />
+          <div class="card-overlay"></div>
+          <div class="card-content">
+            <span>Trajet confortable</span>
+            <h3>Marrakech</h3>
+            <p>A partir de 350 MAD</p>
+          </div>
+        </article>
+
+        <article class="pkg-card" onclick="scrollToForm()">
+          <div class="card-transport-badge">Avion</div>
+          <img src="https://images.unsplash.com/photo-1530521954074-e64f6810b32d?w=600&q=80" alt="Bali" />
+          <div class="card-overlay"></div>
+          <div class="card-content">
+            <span>Destination soleil</span>
+            <h3>Bali</h3>
+            <p>A partir de 9 900 MAD</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <main class="reservation-zone">
+      <section class="box" id="formulaire">
+        <div class="form-panel">
+          <span class="mini-title">FORMULAIRE</span>
+          <h2>Reservez votre <em>voyage</em></h2>
+
+          <form id="form" class="form-grid">
+            <div>
+              <label for="nom">Nom complet</label>
+              <input type="text" id="nom" placeholder="Mohammed Alami" />
+            </div>
+
+            <div>
+              <label for="destination">Destination</label>
+              <input type="text" id="destination" placeholder="Ex: Paris" />
+            </div>
+
+            <div>
+              <label for="date">Date depart</label>
+              <input type="date" id="date" />
+            </div>
+
+            <div>
+              <label for="personnes">Nombre personnes</label>
+              <input type="number" id="personnes" min="1" placeholder="Ex: 2" />
+            </div>
+
+            <div>
+              <label for="transport">Moyen transport</label>
+              <select id="transport">
+                <option>Bus</option>
+                <option>Train</option>
+                <option>Avion</option>
+                <option>Voiture</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="telephone">Telephone</label>
+              <input type="text" id="telephone" placeholder="0612345678" />
+            </div>
+
+            <div class="buttons">
+              <button type="submit">Confirmer ma reservation</button>
+              <button type="button" id="btnActualiser">Actualiser</button>
+            </div>
+          </form>
+
+          <p id="message"></p>
+        </div>
+      </section>
+
+      <section class="list-panel" id="liste">
+        <div class="section-title">
+          <span>MES VOYAGES</span>
+          <h2>Reservations <em>enregistrees</em></h2>
+        </div>
+        <div id="reservations" class="reservations-grid"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; 2026 Ilyas Rabaa Developer. Tous droits reserves.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

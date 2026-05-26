@@ -1,0 +1,26 @@
+[
+  {
+    "nom": "Sara Amrani",
+    "destination": "Paris",
+    "date": "2026-06-15",
+    "personnes": "2",
+    "transport": "Avion",
+    "telephone": "0612345678"
+  },
+  {
+    "nom": "ibrahim",
+    "destination": "turkya",
+    "date": "2026-08-01",
+    "personnes": "2",
+    "transport": "Avion",
+    "telephone": "0723456798"
+  },
+  {
+    "nom": "mohammed banani",
+    "destination": "malaga",
+    "date": "2026-07-25",
+    "personnes": "2",
+    "transport": "Avion",
+    "telephone": "0789674523"
+  }
+]
